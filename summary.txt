@@ -1,0 +1,7 @@
+                  count  avg_base_price  avg_recommended_price  avg_price_change_pct  avg_expected_profit_per_unit
+pricing_decision                                                                                                  
+Keep Price        15511          259.52                 259.72                  0.08                        104.18
+Large Discount    17561          260.41                 225.91                -13.24                         69.75
+Large Increase    16776          260.16                 300.87                 15.65                        144.63
+Small Discount    24141          259.82                 244.43                 -5.91                         88.51
+Small Increase    26011          262.53                 280.30                  6.78                        122.52
