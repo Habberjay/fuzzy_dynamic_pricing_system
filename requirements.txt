@@ -1,0 +1,4 @@
+pandas
+numpy
+# PyInstaller is needed to build the Windows executable (only at build time)
+pyinstaller

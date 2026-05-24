@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# PyInstaller
+build/
+*.spec
+
+# Byte-compiled / optimized
+*.pyc
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Don't ignore the built executable (dist) so teacher can run it
+# dist/

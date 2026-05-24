@@ -226,6 +226,59 @@ python fuzzy_dynamic_pricing_system.py
   python -m pip install pandas numpy
   ```
 
+### Option B — Use the prebuilt Windows executable (recommended for teachers)
+
+A single-file Windows executable has been built and bundled with its Python dependencies. Your teacher can run the program on Windows without installing Python, pandas, or numpy.
+
+- Location: `fuzzy_dynamic_pricing_system.exe` (project root)
+- To run: double-click the `fuzzy_dynamic_pricing_system.exe` file or run from PowerShell/CMD:
+
+```powershell
+cd "C:\Users\User\Downloads\fuzzy_dynamic_pricing_system"
+./fuzzy_dynamic_pricing_system.exe
+```
+
+Notes:
+- The executable is Windows-only (built with PyInstaller on Windows). It bundles the runtime and libraries, so no `pip` installs are needed to run it.
+- Windows security (SmartScreen/antivirus) may show a warning for an unsigned executable from an unknown publisher. If that happens, choose the option to run anyway or consult your IT/teacher.
+
+### How I built the executable (for maintainers)
+
+I used PyInstaller to create a one-file executable. If you want to reproduce the build or create an updated EXE on Windows, run these commands from the project folder:
+
+```powershell
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m PyInstaller --onefile --name fuzzy_dynamic_pricing_system fuzzy_dynamic_pricing_system.py
+```
+
+Or run the included PowerShell helper:
+
+```powershell
+.\tools\build_exe.ps1
+```
+
+After a successful build, PyInstaller places the single executable in the `dist` folder; this cleanup step then moved the executable into the project root for easy access:
+
+- `fuzzy_dynamic_pricing_system.exe` (project root)
+
+If you are building on a different Windows machine, ensure the Python version and installed packages match what was used during packaging to avoid hidden import issues.
+
+### Data files and samples
+
+To keep the repository tidy, the full generated datasets have been archived and a small sample is provided:
+
+- Full datasets (archived): `data/datasets_full.zip` — contains the original CSVs.
+- Small samples (100 rows) for quick inspection:
+  - `data/retail_dynamic_pricing_100000_sample_100.csv`
+  - `data/fuzzy_pricing_results_100000_sample_100.csv`
+
+If you need the full datasets unzipped, extract `data/datasets_full.zip`.
+
+### Release ZIP
+
+A release ZIP copy of the executable is available at `releases/fuzzy_dynamic_pricing_system.zip`. The single-file executable also remains in the project root for immediate use by your teacher.
+
 ---
 
 ## 7. Results and Interpretation
